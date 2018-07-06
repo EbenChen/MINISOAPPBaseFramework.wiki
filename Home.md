@@ -1,8 +1,12 @@
 1、自定义Tabbar
 	1.1、实现Tabbar的每个Item项的model
+
 		@property (nonatomic, copy) NSString *itemName;
+
 		@property (nonatomic, strong) UIImageView *itemIcon;
+
 		@property (nonatomic, strong) UIImageView *itemSelectedIcon;
+
 	1.2、item点击动画，选中状态
 
 	1.3、item右上角的红点数据或者标识
@@ -30,7 +34,8 @@
 	3.1、使用MJExtensions实现
 
 4、封装baseTableview
-	4.1、对外只需要提供datasource和delegates
+
+	4.1、对外只需要提供datasource和delegates[未完善]
 
 	4.2、通过block回传交互信息
 
